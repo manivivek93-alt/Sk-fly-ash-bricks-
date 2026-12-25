@@ -1,0 +1,16 @@
+SK FLY ASH BRICKS — PWA INSTALLATION
+
+1. Upload all files in this folder to a web host that serves the site over HTTPS.
+2. Open the hosted index.html URL in Chrome on Android.
+3. Use Chrome menu > Install app (or Add to Home screen).
+4. Open the installed app once while online so its files are cached.
+
+IMPORTANT DATA NOTES
+- The existing HTML app stores records in this browser's local storage.
+- Offline use is supported after the first successful online load and cache.
+- Data is not automatically synchronized between phone and computer.
+- Use Backup > Download Full Backup (JSON) and Restore JSON Backup to transfer data.
+- Keep regular backups. Clearing browser/app storage can erase locally stored records.
+
+This package is a PWA website bundle, not a compiled APK. An APK needs an Android build
+environment/signing step (for example Android Studio) or a trusted packaging service.
